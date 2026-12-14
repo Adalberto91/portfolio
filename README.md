@@ -32,3 +32,12 @@ Aqui você encontra, de forma simples e direta, minhas áreas de atuação, as t
 - **GitHub:** [@Adalberto91](https://github.com/Adalberto91)
 
 > **Educação que forma, inspira e transforma.**
+
+
+## Projetos didáticos em destaque
+
+- 📚 **[API de Catálogo de Cursos](https://github.com/Adalberto91/api-catalogo-cursos)** — API REST em Node.js puro com CRUD, validação e testes. Rodar: `npm start` · Testar: `npm test`
+- 📝 **[Relatório de Notas da Turma](https://github.com/Adalberto91/relatorio-notas-turma)** — Python para apoiar o professor: CSV de notas vira relatório da turma. Rodar: `python notas.py dados_exemplo.csv`
+- 🌡️ **[Monitor de Temperatura com Arduino](https://github.com/Adalberto91/arduino-monitor-temperatura)** — robótica didática com LM35 e LED de alerta, com explicação do circuito e simulação.
+- 🎓 **[SENAI 2026](https://github.com/Adalberto91/senai-2026)** — ferramentas de sala de aula, como o Sorteador de Alunos.
+- 🏆 **[Hackathon DevConnect — FlixDev](https://github.com/Adalberto91/hackathon-devconnect-flixdev)** — projeto educacional de hackathon no SENAI Bahia.
