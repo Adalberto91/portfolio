@@ -43,7 +43,7 @@ Este portfólio reúne apenas **trabalhos reais e públicos**, com links para o 
 
 **Desenvolvimento**
 
-Java · Python · JavaScript · Node.js · HTML · CSS · APIs
+Python · JavaScript · Node.js · HTML · CSS · APIs
 
 **Ferramentas & colaboração**
 
