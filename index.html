@@ -1,87 +1,132 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Adalberto Santana — Professor e Desenvolvedor Full Stack</title>
-  <meta name="description" content="Portfólio pessoal de Adalberto Santana, professor de Desenvolvimento de Sistemas no SENAI Bahia e desenvolvedor Full Stack." />
-  <style>
-    :root { --azul: #0b3d66; --azul-claro: #e8f1f8; --texto: #1c2733; --suave: #52616e; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--texto); line-height: 1.6; background: #fff; }
-    header { background: var(--azul); color: #fff; padding: 3.5rem 1.25rem 3rem; text-align: center; }
-    header h1 { margin: 0 0 .5rem; font-size: 2.4rem; }
-    header p { margin: .25rem auto; max-width: 42rem; }
-    .cargo { font-size: 1.15rem; font-weight: 600; }
-    main { max-width: 52rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
-    h2 { color: var(--azul); border-bottom: 2px solid var(--azul-claro); padding-bottom: .35rem; margin-top: 2.25rem; }
-    ul { padding-left: 1.25rem; }
-    .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
-    .tags li { background: var(--azul-claro); color: var(--azul); border-radius: 999px; padding: .25rem .8rem; font-weight: 600; font-size: .95rem; }
-    .projeto { border: 1px solid #d7e2ec; border-radius: .75rem; padding: 1rem 1.25rem; margin: 1rem 0; }
-    .projeto h3 { margin: 0 0 .35rem; }
-    .projeto p { margin: 0; color: var(--suave); }
-    a { color: var(--azul); }
-    .contato { list-style: none; padding: 0; }
-    .contato li { margin: .4rem 0; }
-    footer { text-align: center; padding: 2rem 1.25rem; background: var(--azul-claro); color: var(--azul); font-weight: 600; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adalberto Santana — Professor e Desenvolvedor Full Stack</title>
+<meta name="description" content="Portfólio de Adalberto Santana, professor de Desenvolvimento de Sistemas no SENAI Bahia e desenvolvedor Full Stack. Projetos, competências e contato.">
+<meta name="theme-color" content="#0b2a4a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adalberto Santana — Professor e Desenvolvedor Full Stack">
+<meta property="og:description" content="Educação que forma, inspira e transforma. Desenvolvimento de sistemas, robótica, Arduino, eletrotécnica e design.">
+<meta property="og:url" content="https://adalberto91.github.io/portfolio/">
+<meta property="og:image" content="https://github.com/Adalberto91.png">
+<link rel="icon" href="https://github.com/Adalberto91.png">
+<style>
+:root{--navy:#0b2a4a;--navy2:#123d66;--teal:#0e7c7b;--teal-soft:#e6f4f3;--ink:#17242f;--muted:#5b6b78;--line:#dbe5ec;--bg:#f7f9fb;--card:#fff;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--navy2)}a:focus-visible{outline:3px solid #7fc8c7;outline-offset:3px}
+.wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:10px 14px;z-index:20;border-radius:8px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.brand img{width:40px;height:40px;border-radius:50%;object-fit:cover}.brand small{display:block;font-weight:600;color:var(--muted)}
+.menu{display:flex;gap:26px;list-style:none;margin:0;padding:0}.menu a{text-decoration:none;color:var(--muted);font-weight:650;font-size:.95rem}.menu a:hover{color:var(--teal)}
+.hero{background:linear-gradient(135deg,#081f38 0%,var(--navy) 55%,#0d4f5c 100%);color:#fff;padding:88px 0 76px}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
+.eyebrow{margin:0 0 16px;color:#8fd8d2;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.045em;margin:0 0 18px}
+.role{font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:700;color:#dcebf7;margin:0 0 18px}
+.lead{font-size:1.08rem;color:#c7d7e6;max-width:42rem;margin:0 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:800;border:1px solid transparent}
+.btn-primary{background:#fff;color:var(--navy)}.btn-ghost{color:#fff;border-color:rgba(255,255,255,.45)}.btn:hover{transform:translateY(-1px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:28px 0 0}.chips li{border:1px solid rgba(255,255,255,.28);color:#e6f0f8;border-radius:999px;padding:5px 12px;font-size:.88rem}
+.profile{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:28px;text-align:center}
+.profile img{width:168px;height:168px;border-radius:50%;object-fit:cover;border:5px solid rgba(255,255,255,.85)}
+.profile p{margin:20px 0 4px;font-size:1.15rem;font-weight:800}.profile span{color:#bcd2e5}
+section{padding:76px 0}.section-head{max-width:46rem;margin-bottom:36px}.kicker{color:var(--teal);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem;margin:0 0 10px}
+h2{font-size:clamp(2rem,4vw,2.8rem);line-height:1.12;letter-spacing:-.035em;color:var(--navy);margin:0 0 14px}.section-head p{color:var(--muted);margin:0;font-size:1.05rem}
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:48px}.about p{color:#344653;font-size:1.05rem;margin:0 0 18px}.about strong{color:var(--navy)}
+.principles{display:grid;gap:14px}.principle{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.principle h3{margin:0 0 6px;color:var(--navy)}.principle p{margin:0;color:var(--muted);font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .2s ease,box-shadow .2s ease}.card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(11,42,74,.09)}
+.icon{width:46px;height:46px;border-radius:13px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-weight:900;font-size:1.1rem;margin-bottom:18px}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}.project.featured{grid-column:1/-1;background:linear-gradient(135deg,#fff,#eef6f8)}
+.project-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.project h3{margin:0 0 10px;color:var(--navy);font-size:1.28rem;line-height:1.3}.project p{color:var(--muted);margin:0 0 20px}
+.badge{white-space:nowrap;background:var(--teal-soft);color:#096664;border-radius:999px;padding:4px 10px;font-size:.78rem;font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:auto 0 20px}.tags li{background:#eef3f7;color:#38566e;border-radius:999px;padding:4px 10px;font-size:.84rem;font-weight:700}
+.project a{font-weight:800;text-decoration:none}.project a:hover{text-decoration:underline}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.skill{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}.skill h3{margin:0 0 14px;color:var(--navy)}.skill ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.skill li{background:#eef3f7;border-radius:999px;padding:6px 12px;font-weight:700;color:#38566e;font-size:.92rem}
+.study{margin-top:18px;background:var(--teal-soft);border:1px solid #c8e6e3;border-radius:var(--radius);padding:22px 26px;color:#174f52}.study strong{color:#0b3d40}
+.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .section-head p{color:#c7d7e6}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-card{display:block;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px;color:#fff;text-decoration:none}.contact-card:hover{background:rgba(255,255,255,.12)}.contact-card span{display:block;color:#9fc0da;font-size:.9rem;margin-bottom:6px}.contact-card strong{font-size:1.08rem;overflow-wrap:anywhere}
+footer{background:#071b30;color:#bcd2e5;padding:34px 0;text-align:center}footer .signature{color:#fff;font-weight:800;font-size:1.08rem;margin:0 0 6px}footer p{margin:0}
+@media(max-width:860px){.menu{display:none}.hero{padding:64px 0}.hero-grid,.about{grid-template-columns:1fr}.profile{max-width:360px}.grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}section{padding:56px 0}.grid,.projects,.skills{grid-template-columns:1fr}.project.featured{grid-column:auto}.brand small{display:none}.actions .btn{flex:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Adalberto Santana</h1>
-    <p class="cargo">Professor de Desenvolvimento de Sistemas no SENAI Bahia · Desenvolvedor Full Stack</p>
-    <p>Salvador, Bahia, Brasil</p>
-  </header>
-  <main>
-    <section>
-      <h2>Sobre mim</h2>
-      <p>Ensino e desenvolvo com a convicção de que tecnologia se aprende fazendo: com prática, colaboração e projetos que fazem sentido para quem está aprendendo. Minha trajetória também passa pela eletrotécnica, pela robótica com Arduino, pelo design e pela pedagogia — uma combinação que levo para a sala de aula todos os dias.</p>
-    </section>
-    <section>
-      <h2>Áreas de atuação</h2>
-      <ul>
-        <li>Desenvolvimento de sistemas e programação</li>
-        <li>Desenvolvimento web, backend e APIs</li>
-        <li>Ferramentas digitais para a sala de aula</li>
-        <li>Robótica educacional e Arduino</li>
-        <li>Eletrotécnica</li>
-        <li>Design e pedagogia</li>
-      </ul>
-    </section>
-    <section>
-      <h2>Tecnologias</h2>
-      <ul class="tags">
-        <li>Java</li>
-        <li>Python</li>
-        <li>JavaScript</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Git</li>
-        <li>GitHub</li>
-      </ul>
-      <p>Estudando: Flutter e DevOps.</p>
-    </section>
-    <section>
-      <h2>Projetos em destaque</h2>
-      <article class="projeto">
-        <h3><a href="https://github.com/Adalberto91/hackathon-devconnect-flixdev">Hackathon DevConnect — FlixDev</a></h3>
-        <p>Projeto educacional de hackathon para ensinar backend, APIs e colaboração entre equipes em um ambiente simulado de desenvolvimento.</p>
-      </article>
-      <article class="projeto">
-        <h3><a href="https://github.com/Adalberto91/senai-2026">SENAI 2026</a></h3>
-        <p>Ferramentas e projetos de sala de aula, incluindo o sorteador de alunos usado nas dinâmicas das aulas.</p>
-      </article>
-    </section>
-    <section>
-      <h2>Contato</h2>
-      <ul class="contato">
-        <li>LinkedIn: <a href="https://www.linkedin.com/in/adalberto-santana-4a475196/">Adalberto Santana</a></li>
-        <li>Instagram: <a href="https://www.instagram.com/adalbertotsantana/">@adalbertotsantana</a></li>
-        <li>GitHub: <a href="https://github.com/Adalberto91">@Adalberto91</a></li>
-      </ul>
-    </section>
-  </main>
-  <footer>Educação que forma, inspira e transforma.</footer>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="Adalberto Santana — início"><img src="https://github.com/Adalberto91.png" alt=""><span>Adalberto Santana<small>Professor · Desenvolvedor Full Stack</small></span></a>
+<nav aria-label="Navegação principal"><ul class="menu"><li><a href="#sobre">Sobre</a></li><li><a href="#areas">Áreas</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#competencias">Competências</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+</div></header>
+<main id="conteudo">
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Salvador · Bahia · Brasil</p>
+<h1>Adalberto Santana</h1>
+<p class="role">Professor de Desenvolvimento de Sistemas no SENAI Bahia e desenvolvedor Full Stack</p>
+<p class="lead">Ensino tecnologia conectando software, hardware e sala de aula. Meu trabalho é transformar conceitos em prática — com clareza, curiosidade e projetos que fazem sentido para quem está aprendendo.</p>
+<div class="actions"><a class="btn btn-primary" href="#projetos">Ver projetos publicados</a><a class="btn btn-ghost" href="#contato">Entrar em contato</a></div>
+<ul class="chips" aria-label="Áreas de atuação"><li>Desenvolvimento de Sistemas</li><li>Robótica &amp; Arduino</li><li>Eletrotécnica</li><li>Design</li></ul>
+</div>
+<aside class="profile" aria-label="Assinatura profissional"><img src="https://github.com/Adalberto91.png" alt="Foto de perfil de Adalberto Santana"><p>“Educação que forma, inspira e transforma.”</p><span>É assim que eu enxergo o ensino de tecnologia.</span></aside>
+</div></section>
+<section id="sobre"><div class="wrap">
+<div class="section-head"><p class="kicker">Sobre</p><h2>Tecnologia com propósito, ensino com presença</h2></div>
+<div class="about">
+<div>
+<p>Sou <strong>professor de Desenvolvimento de Sistemas no SENAI Bahia</strong> e <strong>desenvolvedor Full Stack</strong>. Minha trajetória reúne programação, robótica com Arduino, eletrotécnica e design — áreas que, juntas, me ajudam a enxergar um sistema por inteiro: da interface ao circuito, do código à experiência de quem usa.</p>
+<p>Na sala de aula e nos projetos, valorizo o <strong>aprender fazendo</strong>: experimentar, errar com segurança, entender o porquê e construir algo real. É esse caminho que aparece nos projetos publicados aqui — ferramentas para a rotina escolar, APIs, automações em Python e monitoramento com Arduino.</p>
+<p>Este portfólio reúne apenas <strong>trabalhos reais e públicos</strong>, com links para o código. Sem exageros: o que está aqui pode ser aberto, lido e conferido.</p>
+</div>
+<div class="principles">
+<article class="principle"><h3>Aprender fazendo</h3><p>Conceito bom é conceito que vira prática, teste e projeto.</p></article>
+<article class="principle"><h3>Clareza antes de complicação</h3><p>Explicar bem é respeitar o tempo e a inteligência de quem aprende.</p></article>
+<article class="principle"><h3>Tecnologia a serviço de pessoas</h3><p>Software, hardware e design só fazem sentido quando resolvem algo real.</p></article>
+</div></div></div></section>
+<section class="alt" id="areas"><div class="wrap">
+<div class="section-head"><p class="kicker">Áreas de atuação</p><h2>Onde eu atuo</h2><p>Uma atuação que atravessa o desenvolvimento de software, o hardware e a educação.</p></div>
+<div class="grid">
+<article class="card"><div class="icon" aria-hidden="true">&lt;/&gt;</div><h3>Desenvolvimento de Sistemas</h3><p>Ensino e prática de programação, lógica, APIs e construção de aplicações.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">FS</div><h3>Desenvolvimento Full Stack</h3><p>Interfaces web e serviços de backend trabalhando juntos, do HTML à API.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">◉</div><h3>Robótica &amp; Arduino</h3><p>Projetos com sensores e microcontroladores para aprender eletrônica na prática.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">ϟ</div><h3>Eletrotécnica</h3><p>Fundamentos elétricos aplicados a sistemas, automação e segurança.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">◐</div><h3>Design</h3><p>Interfaces e materiais claros, organizados e pensados para quem usa e aprende.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">✎</div><h3>Educação</h3><p>Ferramentas e experiências de aprendizagem para a rotina de sala de aula.</p></article>
+</div></div></section>
+<section id="projetos"><div class="wrap">
+<div class="section-head"><p class="kicker">Projetos</p><h2>Projetos reais, publicados</h2><p>Cada projeto abaixo está público no GitHub, com o código disponível para consulta.</p></div>
+<div class="projects">
+<article class="project featured"><div class="project-top"><h3>Hackathon DevConnect — FlixDev</h3><span class="badge">Destaque</span></div><p>Projeto educacional desenvolvido em contexto de hackathon, com foco em backend, APIs e trabalho em colaboração.</p><ul class="tags"><li>Hackathon</li><li>Backend</li><li>APIs</li><li>Colaboração</li></ul><a href="https://github.com/Adalberto91/hackathon-devconnect-flixdev" target="_blank" rel="noopener">Ver no GitHub →</a></article>
+<article class="project"><h3>SENAI 2026 — Ferramentas de Sala</h3><p>Ferramentas de apoio à rotina de sala de aula, incluindo sorteador, para deixar o dia a dia da turma mais organizado.</p><ul class="tags"><li>JavaScript</li><li>Educação</li><li>Ferramentas</li></ul><a href="https://github.com/Adalberto91/senai-2026-ferramentas-sala" target="_blank" rel="noopener">Ver no GitHub →</a></article>
+<article class="project"><h3>API — Catálogo de Cursos</h3><p>API para catálogo de cursos construída com Node.js, exercitando a organização de um serviço de backend.</p><ul class="tags"><li>Node.js</li><li>API</li><li>Backend</li></ul><a href="https://github.com/Adalberto91/api-catalogo-cursos-node" target="_blank" rel="noopener">Ver no GitHub →</a></article>
+<article class="project"><h3>Relatório de Notas em Python</h3><p>Projeto em Python voltado ao tratamento e à apresentação de notas, unindo programação e rotina educacional.</p><ul class="tags"><li>Python</li><li>Educação</li><li>Automação</li></ul><a href="https://github.com/Adalberto91/relatorio-notas-python" target="_blank" rel="noopener">Ver no GitHub →</a></article>
+<article class="project"><h3>Monitor de Temperatura com Arduino</h3><p>Monitoramento de temperatura com Arduino e sensor LM35 — software e hardware trabalhando juntos.</p><ul class="tags"><li>Arduino</li><li>Sensor LM35</li><li>Robótica</li></ul><a href="https://github.com/Adalberto91/monitor-temperatura-arduino-lm35" target="_blank" rel="noopener">Ver no GitHub →</a></article>
+</div></div></section>
+<section class="alt" id="competencias"><div class="wrap">
+<div class="section-head"><p class="kicker">Competências</p><h2>O que eu sei fazer — e posso mostrar</h2><p>Competências ligadas à minha atuação e aos projetos publicados neste portfólio.</p></div>
+<div class="skills">
+<article class="skill"><h3>Desenvolvimento</h3><ul><li>Java</li><li>Python</li><li>JavaScript</li><li>Node.js</li><li>HTML</li><li>CSS</li><li>APIs</li></ul></article>
+<article class="skill"><h3>Ferramentas &amp; colaboração</h3><ul><li>Git</li><li>GitHub</li><li>Trabalho em equipe</li><li>Hackathons</li></ul></article>
+<article class="skill"><h3>Hardware &amp; eletrotécnica</h3><ul><li>Arduino</li><li>Sensor LM35</li><li>Robótica educacional</li><li>Eletrotécnica</li></ul></article>
+<article class="skill"><h3>Educação &amp; design</h3><ul><li>Ensino de programação</li><li>Ferramentas de sala de aula</li><li>Design de interfaces</li><li>Materiais de aprendizagem</li></ul></article>
+</div>
+<p class="study"><strong>Em estudo:</strong> Flutter e DevOps — próximos passos da minha formação contínua, apresentados como estudo, não como especialidade consolidada.</p>
+</div></section>
+<section class="contact" id="contato"><div class="wrap">
+<div class="section-head"><p class="kicker">Contato</p><h2>Vamos conversar?</h2><p>Para falar sobre ensino de tecnologia, projetos ou colaboração, me encontre nos canais abaixo.</p></div>
+<div class="contact-grid">
+<a class="contact-card" href="https://www.linkedin.com/in/adalberto-santana-2a5a1b2b3" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Adalberto Santana</strong></a>
+<a class="contact-card" href="https://github.com/Adalberto91" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/Adalberto91</strong></a>
+<a class="contact-card" href="https://www.instagram.com/adalbertotsantana" target="_blank" rel="noopener"><span>Instagram</span><strong>@adalbertotsantana</strong></a>
+</div></div></section>
+</main>
+<footer><div class="wrap"><p class="signature">Educação que forma, inspira e transforma.</p><p>© <span id="ano">2026</span> Adalberto Santana · Salvador, Bahia, Brasil</p></div></footer>
+<script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
 </body>
 </html>
