@@ -38,7 +38,6 @@ Este portfólio reúne apenas **trabalhos reais e públicos**, com links para o 
 | [SENAI 2026 — Ferramentas de Sala](https://github.com/Adalberto91/senai-2026-ferramentas-sala) | Ferramentas de apoio à rotina de sala de aula, incluindo sorteador | JavaScript e educação |
 | [API — Catálogo de Cursos](https://github.com/Adalberto91/api-catalogo-cursos-node) | API para catálogo de cursos construída com Node.js | Node.js, API e backend |
 | [Relatório de Notas em Python](https://github.com/Adalberto91/relatorio-notas-python) | Tratamento e apresentação de notas unindo programação e rotina educacional | Python e automação |
-| [Monitor de Temperatura com Arduino](https://github.com/Adalberto91/monitor-temperatura-arduino-lm35) | Monitoramento de temperatura com Arduino e sensor LM35 | Arduino, LM35 e robótica |
 
 ## Competências
 
